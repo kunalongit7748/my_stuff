@@ -1,0 +1,6 @@
+{
+  "name": "Perfect Shine Unisex Salon",
+  "description": "Ajmer's premier unisex salon for master haircutting, top bridal makeup, hair rebonding, keratin protein treatments, and precision grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
